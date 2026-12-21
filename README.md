@@ -27,6 +27,10 @@ Projekt prati šest faza iz uputa za projekt. Svaka faza ima svoju bilježnicu:
 - `05_evaluation.ipynb`: jedina provjera odabranog modela na testnom skupu, s rezultatima po podlogama i po sesijama
 - `06_interpretation_and_conclusion.ipynb`: tumačenje rezultata, odgovori na pitanja iz prve faze, ograničenja i zaključak
 
+Nakon završne evaluacije dodana je još jedna bilježnica, prema prijedlozima profesora:
+
+- `07_additional_checks.ipynb`: ponovljene podjele 80/20 po podlozi, s nasumičnim nizovima i s cijelim sesijama, i usporedba mjera s referentnim vrijednostima
+
 Ostalo u repozitoriju:
 
 - `data`: podaci s natjecanja i datoteke koje bilježnice spremaju jedna za drugu
@@ -48,7 +52,7 @@ Lokalni setup se nalazi u local_setup.ipynb notebooku i opisan je za macOS, linu
 
 ## Kako ponoviti rezultate
 1. Postaviti lokalno okruženje prema uputama u `local_setup.ipynb`.
-2. Pokrenuti bilježnice redom, od `01` do `06`. Svaka bilježnica čita datoteke koje su prethodne spremile u mapu `data`.
+2. Pokrenuti bilježnice redom, od `01` do `07`. Svaka bilježnica čita datoteke koje su prethodne spremile u mapu `data`.
 
 Svaki korak koji ovisi o slučaju ima zadan `random_state`, pa ponovno pokretanje na istom računalu daje iste brojeve. Na drugom računalu ili s drugim verzijama biblioteka brojevi random foresta mogu se razlikovati u trećoj decimali. Verzije kojima su dobiveni spremljeni ispisi ispisane su na kraju bilježnice `06_interpretation_and_conclusion.ipynb`.
 
